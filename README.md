@@ -8,7 +8,7 @@
 
 If you catch me without lo-fi or jazz-hop playing, something has gone terribly wrong. 🎧
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blueviolet&style=flat-square&label=visitors)
+![Profile Views](https://komarev.com/ghpvc/?username=abhishkrit&color=blueviolet&style=flat-square&label=visitors)
 
 <br clear="right"/>
 
@@ -17,7 +17,7 @@ If you catch me without lo-fi or jazz-hop playing, something has gone terribly w
 ### 🛠️ My Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,ts,bash,vscode,obsidian,git,github,linux" alt="C, TypeScript, Bash, VS Code, Obsidian, Git, GitHub, Linux" />
+  <img src="https://skillicons.dev/icons?i=c,ts,bash,vscode,obsidian,git,github,linux" alt="C, TypeScript, Bash, VS Code, Obsidian, GitHub, Linux" />
 </p>
 
 ---
