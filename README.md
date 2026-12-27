@@ -1,4 +1,4 @@
-<img align="right" width="220" src="[./cat.gif](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYm9yeXpzeWJzOW5iZHRsZjlqNHIwd3YxdzZiY2gyeTk2a3g4Y2tmdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/p9zGMYsCSglyMgnJgN/giphy.gif)" alt="Cat typing" />
+<img align="right" width="220" src="https://media.giphy.com/media/p9zGMYsCSglyMgnJgN/giphy.gif" alt="Cat typing" />
 
 # Yo, I'm Abhishkrit! 👋
 
@@ -8,7 +8,7 @@
 
 If you catch me without lo-fi or jazz-hop playing, something has gone terribly wrong. 🎧
 
-![Profile Views](https://komarev.com/ghpvc/?username=abhishkrit&color=blueviolet&style=flat-square&label=visitors)
+![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=abhiskrit.abhishkrit&left_text=visitors&right_color=blueviolet)
 
 <br clear="right"/>
 
@@ -17,7 +17,7 @@ If you catch me without lo-fi or jazz-hop playing, something has gone terribly w
 ### 🛠️ My Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,ts,bash,vscode,obsidian,git,github,linux" alt="C, TypeScript, Bash, VS Code, Obsidian, GitHub" />
+  <img src="https://skillicons.dev/icons?i=c,ts,bash,vscode,obsidian,github" alt="C, TypeScript, Bash, VS Code, Obsidian, GitHub" />
 </p>
 
 ---
