@@ -6,7 +6,7 @@
 
 *I just like to larp.*
 
-If you catch me without lo-fi or jazz-hop playing, something has gone terribly wrong. 🎧
+Powered by jazz-hop 🎧
 
 ![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=abhiskrit.abhishkrit&left_text=visitors&right_color=blueviolet)
 
